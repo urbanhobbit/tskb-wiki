@@ -4,7 +4,7 @@
 
 | Tarih | Başlık | PDF |
 |-------|--------|-----|
-| 23.11.2026 | TSKB Haftalık Görünüm — 23 Kasım 2026 | [PDF](raw/pdfs/haftalik-gorunum-20261123.pdf) |
+| 30.11.2026 | TSKB Haftalık Görünüm — 30 Kasım 2026 | [PDF](raw/pdfs/haftalik-gorunum-20261130.pdf) |
 
 ## Kavramlar
 
