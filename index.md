@@ -4,7 +4,7 @@
 
 | Tarih | Başlık | PDF |
 |-------|--------|-----|
-| 07.12.2026 | TSKB Haftalık Görünüm — 7 Aralık 2026 | [PDF](raw/pdfs/haftalik-gorunum-20261207.pdf) |
+| 14.12.2026 | TSKB Haftalık Görünüm — 14 Aralık 2026 | [PDF](raw/pdfs/haftalik-gorunum-20261214.pdf) |
 
 ## Kavramlar
 
